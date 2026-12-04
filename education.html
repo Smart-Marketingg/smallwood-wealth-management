@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Education: Free Guides &amp; Books | Smallwood Wealth Management</title>
+<meta name="description" content="Free guides from Smallwood Wealth Management on tax planning, business planning, retirement income, Social Security, annuities, and estate planning, plus John L. Smallwood’s book.">
+<link rel="icon" type="image/png" href="https://smallwoodassociates.com/wp-content/uploads/2024/08/Favicon.png">
+<meta property="og:site_name" content="Smallwood Wealth Management">
+<meta property="og:title" content="Education: Free Guides &amp; Books | Smallwood Wealth Management">
+<meta property="og:description" content="Free guides from Smallwood Wealth Management on tax planning, business planning, retirement income, Social Security, annuities, and estate planning, plus John L. Smallwood’s book.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://smallwoodassociates.com/wp-content/uploads/2025/03/DJI_20250124105707_0112_D_HDR-min-1-scaled.jpeg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@smallwoodwealth">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&family=Nunito+Sans:opsz,wght@6..12,300;6..12,400;6..12,500;6..12,600;6..12,700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#1b164e;
+    --navy-800:#151140;
+    --navy-600:#2c2570;
+    --sky:#a3cef2;
+    --sky-line:#7bb0e6;
+    --sky-tint:#eef5fd;
+    --ink:#252526;
+    --gray:#6f7178;
+    --line:#e4e8ee;
+    --canvas:#ffffff;
+    --cta:var(--navy);          /* primary button fill — change here for a brighter blue */
+    --cta-ink:#ffffff;          /* primary button text */
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Nunito Sans',sans-serif;
+    color:var(--ink);
+    background:var(--canvas);
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+  h1,h2,h3{font-family:'Nunito',sans-serif;font-weight:600;color:var(--navy);line-height:1.18;letter-spacing:.01em}
+  a{color:inherit;text-decoration:none}
+  .eyebrow{
+    font-family:'Nunito Sans';font-weight:600;font-size:12px;letter-spacing:.26em;
+    text-transform:uppercase;color:var(--sky-line);
+  }
+  .btn{
+    display:inline-block;background:var(--cta);color:var(--cta-ink);
+    font-weight:600;font-size:15px;letter-spacing:.01em;
+    padding:15px 30px;border:1px solid var(--cta);border-radius:2px;
+    transition:transform .15s ease, background .15s ease, box-shadow .15s ease;
+    cursor:pointer;
+  }
+  .btn:hover{background:var(--navy-600);border-color:var(--navy-600);transform:translateY(-1px);box-shadow:0 10px 24px rgba(27,22,78,.18)}
+  .btn:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+  .btn-ghost{
+    display:inline-block;background:transparent;color:var(--navy);
+    font-weight:600;font-size:15px;padding:15px 30px;border:1px solid var(--line);border-radius:2px;
+    transition:border-color .15s ease,background .15s ease;
+  }
+  .btn-ghost:hover{border-color:var(--sky-line);background:var(--sky-tint)}
+  .textlink{font-weight:600;color:var(--navy);border-bottom:2px solid var(--sky);padding-bottom:2px}
+  .textlink:hover{border-bottom-color:var(--navy)}
+
+  /* ---------- header ---------- */
+  header{position:sticky;top:0;z-index:50;background:var(--navy);color:#fff}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+  .nav img{height:34px;width:auto;display:block}
+  .nav ul{display:flex;gap:16px;list-style:none;align-items:center}
+  .nav ul a{font-size:13px;font-weight:500;color:#dfe2ee;letter-spacing:.01em;white-space:nowrap}
+  .nav ul a:hover{color:#fff}
+  .nav-right{display:flex;align-items:center;gap:16px}
+  .portal{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--sky);font-weight:600}
+  .nav .btn{white-space:nowrap;padding:10px 20px;font-size:13.5px;background:#fff;color:var(--navy);border-color:#fff}
+  .nav .btn:hover{background:var(--sky);border-color:var(--sky);color:var(--navy);box-shadow:none}
+  .burger{display:none;background:none;border:0;color:#fff;font-size:26px;cursor:pointer}
+  @media(max-width:1150px){
+    .nav ul,.portal{display:none}
+    .burger{display:block}
+  }
+
+  /* ---------- hero ---------- */
+  .hero{padding:82px 0 70px;border-bottom:1px solid var(--line)}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+  .hero h1{font-size:clamp(34px,5vw,52px);margin:16px 0 22px}
+  .hero p.lead{font-size:clamp(16px,1.7vw,18.5px);color:#3d3f45;max-width:40ch;margin-bottom:30px;font-weight:400}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+  .microline{margin-top:16px;font-size:12.5px;color:var(--gray);letter-spacing:.02em}
+  .hero-anim{animation:rise .8s ease both}
+  @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+
+  /* wealth-curve signature graphic */
+  .curve-card{position:relative;background:linear-gradient(180deg,#fff, var(--sky-tint));border:1px solid var(--line);border-radius:6px;padding:26px 24px 20px;box-shadow:0 24px 60px rgba(27,22,78,.10)}
+  .curve-card .label{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gray);font-weight:600}
+  .curve-card .marker{font-family:'Nunito',sans-serif;color:var(--navy);font-size:15px;font-weight:600;margin-top:2px}
+  svg .cpath{fill:none;stroke:var(--navy);stroke-width:3;stroke-linecap:round;
+    stroke-dasharray:640;stroke-dashoffset:640;animation:draw 1.9s .3s ease forwards}
+  svg .cfill{fill:url(#g1);opacity:.9}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  .dot{animation:pop .4s 1.9s ease both}
+  @keyframes pop{from{transform:scale(0);opacity:0}to{transform:scale(1);opacity:1}}
+
+  /* ---------- section shell ---------- */
+  section{padding:72px 0}
+  .sec-head{max-width:60ch;margin-bottom:40px}
+  .sec-head h2{font-size:clamp(25px,3.2vw,34px);margin-top:10px}
+  .sec-head p{color:#45474d;margin-top:14px}
+
+  /* ---------- three doors ---------- */
+  .doors{background:var(--sky-tint)}
+  .door-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .door{background:#fff;border:1px solid var(--line);border-top:3px solid var(--navy);border-radius:4px;padding:30px 26px;display:flex;flex-direction:column;transition:transform .18s ease,box-shadow .18s ease}
+  .door:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(27,22,78,.12)}
+  .door h3{font-size:19px;margin-bottom:12px}
+  .door p{font-size:14.5px;color:#45474d;flex:1;margin-bottom:18px}
+  .door .go{font-size:13.5px;font-weight:600;color:var(--navy);border-bottom:2px solid var(--sky);padding-bottom:2px;align-self:flex-start}
+  .door .go:hover{border-bottom-color:var(--navy)}
+
+  /* ---------- wealth curve process ---------- */
+  .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0;border-top:1px solid var(--line)}
+  .step{padding:26px 20px 26px 0;border-right:1px solid var(--line)}
+  .step:last-child{border-right:0}
+  .step .n{font-family:'Nunito',sans-serif;font-size:14px;color:var(--sky-line);font-weight:600;letter-spacing:.1em}
+  .step h3{font-size:16px;margin:10px 0 8px}
+  .step p{font-size:13px;color:#52545a}
+  @media(max-width:860px){.steps{grid-template-columns:1fr 1fr}.step{border-right:0;border-bottom:1px solid var(--line)}}
+
+  /* ---------- services grid ---------- */
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+  .svc{background:#fff;padding:30px 26px}
+  .svc h3{font-size:17px;margin-bottom:8px}
+  .svc p{font-size:14px;color:#4b4d53}
+  .svc .tag{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--sky-line);font-weight:600}
+  @media(max-width:820px){.svc-grid{grid-template-columns:1fr 1fr}}
+
+  /* ---------- insights ---------- */
+  .insights{background:var(--navy);color:#fff}
+  .insights h2{color:#fff}
+  .insights .eyebrow{color:var(--sky)}
+  .insights .sec-head p{color:#c7cbdd}
+  .ins-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:22px}
+  .ins-card{background:var(--navy-600);border:1px solid #3a3480;border-radius:5px;padding:26px;display:flex;flex-direction:column}
+  .ins-card .kind{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--sky);font-weight:600;margin-bottom:12px}
+  .ins-card h3{color:#fff;font-size:18px;margin-bottom:10px;line-height:1.3}
+  .ins-card p{font-size:13.5px;color:#cfd3e4;flex:1;margin-bottom:16px}
+  .ins-card .go{font-size:13px;font-weight:600;color:var(--sky);border-bottom:2px solid transparent}
+  .ins-card .go:hover{border-bottom-color:var(--sky)}
+  @media(max-width:820px){.ins-grid{grid-template-columns:1fr}}
+
+  /* ---------- final CTA ---------- */
+  .final{background:var(--sky-tint);text-align:center}
+  .final h2{font-size:clamp(26px,3.4vw,36px)}
+  .final p{max-width:52ch;margin:16px auto 28px;color:#45474d}
+  .final .hero-cta{justify-content:center}
+
+  /* ---------- footer ---------- */
+  footer{background:var(--navy-800);color:#c3c6d6;font-size:13px;padding:56px 0 30px}
+  footer img{height:40px;margin-bottom:18px}
+  .foot-top{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px;padding-bottom:32px;border-bottom:1px solid #322c66}
+  .foot-top h4{font-family:'Nunito Sans';font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#fff;margin-bottom:14px;font-weight:600}
+  .foot-top a{color:#c3c6d6;display:block;margin-bottom:8px}
+  .foot-top a:hover{color:var(--sky)}
+  .disc{padding-top:26px;font-size:11px;line-height:1.7;color:#8f92a8}
+  .disc strong{color:#c3c6d6}
+  .disc .flag{color:var(--sky);font-style:italic}
+  @media(max-width:820px){.hero-grid{grid-template-columns:1fr;gap:36px}.door-grid,.svc-grid{grid-template-columns:1fr}.foot-top{grid-template-columns:1fr}}
+
+  /* mobile menu panel */
+  .mobile-panel{display:none;background:var(--navy-800);border-top:1px solid #322c66}
+  .mobile-panel a{display:block;padding:14px 28px;color:#dfe2ee;font-size:14px;border-bottom:1px solid #2a2560}
+  header.open .mobile-panel{display:block}
+  @media(min-width:1151px){.mobile-panel{display:none !important}}
+
+  /* respect reduced motion — curve and reveals shown statically */
+  @media (prefers-reduced-motion: reduce){
+    svg .cpath{animation:none;stroke-dashoffset:0}
+    .dot{animation:none}
+    .hero-anim{animation:none}
+  }
+
+  /* ---------- subpage extras ---------- */
+  .page-hero{padding:70px 0 56px;border-bottom:1px solid var(--line)}
+  .page-hero h1{font-size:clamp(32px,4.5vw,46px);margin:14px 0 18px}
+  .page-hero p.lead{font-size:clamp(16px,1.7vw,18.5px);color:#3d3f45;max-width:56ch;margin-bottom:28px;font-weight:400}
+  .checklist{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:14px 30px;max-width:900px}
+  .checklist li{position:relative;padding-left:26px;font-size:14.5px;color:#3d3f45}
+  .checklist li::before{content:"";position:absolute;left:0;top:7px;width:12px;height:12px;background:var(--sky);border-radius:2px}
+  @media(max-width:700px){.checklist{grid-template-columns:1fr}}
+  .faq details{border-bottom:1px solid var(--line);padding:18px 0}
+  .faq summary{font-family:'Nunito',sans-serif;font-weight:600;color:var(--navy);font-size:17px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+  .faq summary::after{content:"+";color:var(--sky-line);font-family:'Nunito Sans';font-weight:400;font-size:20px}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{margin-top:12px;font-size:14.5px;color:#45474d;max-width:70ch}
+  .team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  @media(max-width:860px){.team-grid{grid-template-columns:1fr 1fr}}
+  @media(max-width:560px){.team-grid{grid-template-columns:1fr}}
+  .member{background:#fff;border:1px solid var(--line);border-top:3px solid var(--navy);border-radius:4px;padding:26px 24px}
+  .member .mono{width:52px;height:52px;border-radius:50%;background:var(--navy);color:var(--sky);display:flex;align-items:center;justify-content:center;font-family:'Nunito',sans-serif;font-size:19px;font-weight:600;margin-bottom:16px}
+  .member h3{font-size:17px;margin-bottom:4px}
+  .member .role{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--sky-line);font-weight:600;margin-bottom:12px}
+  .member a{display:block;font-size:13px;color:#52545a;margin-top:4px}
+  .member a:hover{color:var(--navy)}
+  .cform{background:var(--sky-tint);border:1px solid var(--line);border-radius:4px;padding:30px 28px}
+  .cform .g2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:560px){.cform .g2{grid-template-columns:1fr}}
+  .cform label{display:block;font-size:12.5px;font-weight:600;color:var(--navy);margin-bottom:6px}
+  .cform .f{display:flex;flex-direction:column;margin-bottom:0}
+  .cform input,.cform select,.cform textarea{width:100%;padding:13px 15px;border:1.5px solid #d9e2ec;border-radius:3px;font-family:'Nunito Sans';font-size:15px;color:var(--ink);background:#fff}
+  .cform input:focus,.cform select:focus,.cform textarea:focus{outline:none;border-color:var(--navy)}
+  .bigsteps .bstep{display:grid;grid-template-columns:80px 1fr;gap:26px;padding:30px 0;border-bottom:1px solid var(--line)}
+  .bigsteps .bstep .n{font-family:'Nunito',sans-serif;font-size:26px;color:var(--sky-line);font-weight:600}
+  .bigsteps .bstep h3{font-size:20px;margin-bottom:8px}
+  .bigsteps .bstep p{font-size:14.5px;color:#45474d;max-width:72ch}
+  .event-card{background:#fff;border:1px solid var(--line);border-top:3px solid var(--navy);border-radius:4px;padding:34px 30px;display:flex;flex-direction:column;gap:14px;max-width:760px}
+  .event-card .meta{font-size:13px;letter-spacing:.06em;color:#52545a;font-weight:500}
+  @media(max-width:820px){.contact-grid{grid-template-columns:1fr !important}}
+  /*vidgrid*/@media(max-width:760px){#podcast-videos .wrap>div[style*="grid"]{grid-template-columns:1fr !important}}
+
+  .link-secondary{font-weight:600;font-size:14.5px;color:var(--navy);border-bottom:1px solid var(--sky-line);padding-bottom:2px;margin-left:6px}
+  .link-secondary:hover{border-bottom-color:var(--navy)}
+  .hero .link-secondary,.lp-band .link-secondary{color:#fff;border-bottom-color:rgba(163,206,242,.7)}
+  .hero .link-secondary:hover,.lp-band .link-secondary:hover{border-bottom-color:#fff}
+  @media(max-width:1150px){.nav .btn{padding:9px 16px;font-size:13px}}
+
+  .sw-dd{position:relative}
+  .sw-dd__btn{background:none;border:0;cursor:pointer;color:#dfe2ee;font:inherit;font-size:13px;font-weight:500;letter-spacing:.01em;display:inline-flex;align-items:center;gap:6px;padding:8px 0;white-space:nowrap}
+  .sw-dd__btn:hover{color:#fff}
+  .sw-dd__btn svg{width:10px;height:10px;transition:transform .2s ease}
+  .sw-dd.is-open .sw-dd__btn svg{transform:rotate(180deg)}
+  .sw-dd__btn:focus-visible{outline:2px solid #fff;outline-offset:4px}
+  .sw-dd__panel{position:absolute;top:calc(100% + 18px);left:50%;transform:translate(-50%,6px);width:300px;background:#fff;box-shadow:0 18px 40px rgba(27,22,78,.18);border-top:3px solid var(--navy);padding:8px 0;list-style:none;margin:0;opacity:0;visibility:hidden;transition:opacity .18s ease,transform .18s ease,visibility .18s;z-index:60;display:block}
+  .sw-dd__panel::before{content:"";position:absolute;left:0;right:0;top:-24px;height:24px}
+  .sw-dd.is-open .sw-dd__panel{opacity:1;visibility:visible;transform:translate(-50%,0)}
+  @media (hover:hover){.sw-dd:hover .sw-dd__panel{opacity:1;visibility:visible;transform:translate(-50%,0)}}
+  .nav ul .sw-dd__panel a{display:block;padding:12px 20px;color:var(--ink);white-space:normal;font-size:14px}
+  .nav ul .sw-dd__panel a:hover,.nav ul .sw-dd__panel a:focus-visible{background:var(--sky-tint);outline:none;color:var(--ink)}
+  .sw-dd__t{display:block;font-weight:600;font-size:14px;color:var(--navy)}
+  .sw-dd__d{display:block;font-size:12px;color:var(--gray);margin-top:2px;line-height:1.4}
+  .sw-dd__sep{height:1px;background:var(--line);margin:6px 20px}
+  .mobile-panel .mp-sub{padding-left:44px !important;font-size:13px !important;color:#c7cbdd !important}
+  .sw-dd__panel{left:auto;right:-40px;transform:translate(0,6px)}
+  .sw-dd.is-open .sw-dd__panel{transform:translate(0,0)}
+  @media (hover:hover){.sw-dd:hover .sw-dd__panel{transform:translate(0,0)}}
+  @media (min-width:1400px){.sw-dd__panel{left:50%;right:auto;transform:translate(-50%,6px)}.sw-dd.is-open .sw-dd__panel{transform:translate(-50%,0)}@media (hover:hover){.sw-dd:hover .sw-dd__panel{transform:translate(-50%,0)}}}
+  .nav .sw-dd__panel{display:block}
+  @media (prefers-reduced-motion:reduce){.sw-dd__panel,.sw-dd__btn svg{transition:none}}
+
+  /* ---------- profile / article / education ---------- */
+  .prof-grid{display:grid;grid-template-columns:340px 1fr;gap:56px;align-items:start}
+  .prof-photo{background:var(--sky-tint);aspect-ratio:4/5;overflow:hidden;position:sticky;top:96px}
+  .prof-photo img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+  .prof p+p{margin-top:14px}
+  .prof .creds{list-style:none;margin:22px 0;padding:18px 22px;background:var(--sky-tint);border-left:2px solid var(--navy);display:grid;gap:6px;font-size:14.5px;font-weight:600;color:var(--navy)}
+  .prof .links{display:flex;flex-wrap:wrap;gap:18px;margin-top:24px;font-size:14px;font-weight:600}
+  .prof .links a{color:var(--navy);border-bottom:1px solid rgba(27,22,78,.3);padding-bottom:2px}
+  .prof .links a:hover{border-color:var(--navy)}
+  .prof .verify-line{margin-top:22px;font-size:13px;color:var(--gray)}
+  .prof .verify-line a{font-weight:600;color:var(--navy)}
+  .back{font-size:13px;font-weight:600;color:var(--navy);border-bottom:1px solid var(--sky-line);padding-bottom:2px}
+  @media(max-width:900px){.prof-grid{grid-template-columns:1fr;gap:32px}.prof-photo{position:static;max-width:340px}}
+  .article{max-width:760px}
+  .article .meta{font-size:13px;color:var(--gray);letter-spacing:.04em;margin-top:14px}
+  .article .video{aspect-ratio:16/9;background:var(--navy);margin:36px 0}
+  .article .video iframe{width:100%;height:100%;border:0;display:block}
+  .article .tx p{margin:0 0 16px;font-size:16px;line-height:1.7}
+  .article .tx strong{color:var(--navy)}
+  .article .note{margin-top:36px;padding:18px 22px;background:var(--sky-tint);border-left:2px solid var(--navy);font-size:13.5px;color:#45474d}
+  .guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+  .guide{background:#fff;padding:24px 22px;display:flex;flex-direction:column}
+  .guide h3{font-size:16px;margin-bottom:8px;flex:1}
+  .guide a{font-size:13.5px;font-weight:600;color:var(--navy);border-bottom:2px solid var(--sky);padding-bottom:2px;align-self:flex-start}
+  .guide a:hover{border-bottom-color:var(--navy)}
+  .edu-sec{padding:48px 0}
+  .edu-sec h2{font-size:clamp(22px,2.6vw,28px);margin:8px 0 22px}
+  @media(max-width:860px){.guide-grid{grid-template-columns:1fr 1fr}}
+  @media(max-width:560px){.guide-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a href="/" aria-label="Smallwood Wealth Management home">
+      <img src="https://smallwoodassociates.com/wp-content/uploads/2025/01/Smallwood_White_Horizontal-1200x335-1-1024x286.png" alt="Smallwood Wealth Management">
+    </a>
+    <ul>
+      <li><a href="/">Home</a></li>
+      <li><a href="/#curve">The Wealth Curve</a></li>
+      <li><a href="/business-owners">Business Owners</a></li>
+      <li><a href="/executives">Executives</a></li>
+      <li><a href="/retirees">Retirees</a></li>
+      <li class="sw-dd" data-sw-dd>
+        <button class="sw-dd__btn" type="button" aria-expanded="false" aria-controls="sw-insights-menu">Insights<svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+        <ul class="sw-dd__panel" id="sw-insights-menu">
+          <li><a href="/insights#articles"><span class="sw-dd__t">Articles</span><span class="sw-dd__d">Planning ideas on tax, exits, estate, and protection</span></a></li>
+          <li><a href="/insights#podcast"><span class="sw-dd__t">Money Isn&rsquo;t Podcast</span><span class="sw-dd__d">Episodes with John Smallwood</span></a></li>
+          <li><a href="/insights#media"><span class="sw-dd__t">Media</span><span class="sw-dd__d">Press, interviews, and appearances</span></a></li>
+          <li><a href="/education"><span class="sw-dd__t">Education</span><span class="sw-dd__d">Free guides and books to download</span></a></li>
+          <li><a href="/events"><span class="sw-dd__t">Events</span><span class="sw-dd__d">Upcoming workshops and seminars</span></a></li>
+          <li class="sw-dd__sep" role="presentation"></li>
+          <li><a href="/199-broad"><span class="sw-dd__t">199 Broad Street</span><span class="sw-dd__d">Our Red Bank home, renovated</span></a></li>
+        </ul>
+      </li>
+      <li><a href="/contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a class="portal" href="https://brokercheck.finra.org/" target="_blank" rel="noopener">BrokerCheck</a>
+      <a class="portal" href="/client-portal">Client Portal</a>
+      <!-- QUIZ_URL: point to the hosted Wealth Curve Scorecard -->
+      <a class="btn" href="/scorecard">Take the Scorecard</a>
+      <button class="burger" aria-label="Menu" aria-expanded="false">&#9776;</button>
+    </div>
+  </div>
+  <nav class="mobile-panel" aria-label="Mobile">
+    <a href="/">Home</a>
+    <a href="/#curve">The Wealth Curve</a>
+    <a href="/business-owners">Business Owners</a>
+    <a href="/executives">Executives</a>
+    <a href="/retirees">Retirees</a>
+    <a href="/insights">Insights</a>
+    <a class="mp-sub" href="/insights#articles">Articles</a>
+    <a class="mp-sub" href="/insights#podcast">Money Isn&rsquo;t Podcast</a>
+    <a class="mp-sub" href="/insights#media">Media</a>
+    <a class="mp-sub" href="/education">Education</a>
+    <a class="mp-sub" href="/199-broad">199 Broad Street</a>
+    <a href="/contact">Contact</a>
+    <a href="/client-portal">Client Portal</a>
+    <a href="https://brokercheck.finra.org/" target="_blank" rel="noopener">BrokerCheck</a>
+  </nav>
+</header>
+<script>
+(function(){var h=document.querySelector('header'),b=document.querySelector('.burger');if(b){b.addEventListener('click',function(){var open=h.classList.toggle('open');b.setAttribute('aria-expanded',open?'true':'false');});}})();
+</script>
+
+<section class="page-hero">
+  <div class="wrap">
+    <span class="eyebrow">Education</span>
+    <h1>Guides and books, free to download.</h1>
+    <p class="lead">Short, practical reads on the questions we hear most &mdash; taxes, exits, retirement income, Social Security, and protecting what you&rsquo;ve built. Enter your email and we&rsquo;ll send the guide.</p>
+    <div class="hero-cta">
+      <a class="btn" href="/scorecard?source=Education">Take the Wealth Curve Scorecard &rarr;</a>
+      <a class="link-secondary" href="/insights">Articles, podcast &amp; media</a>
+    </div>
+  </div>
+</section>
+<section class="edu-sec">
+  <div class="wrap">
+    <span class="eyebrow">Tax Planning</span>
+    <h2>Guides on keeping more of what you earn, this year and after.</h2>
+    <div class="guide-grid">
+      <div class="guide"><h3>Maximize the 2025 Tax Law Change</h3><a href="https://api.leadconnectorhq.com/widget/form/2OQsDWZjsXwy6de35WqD" target="_blank" rel="noopener">Get the guide &rarr;</a></div>
+      <div class="guide"><h3>Work To Reduce Your Taxes In This Year And The Future</h3><a href="https://api.leadconnectorhq.com/widget/form/zbR7jrqqHaoP2vPgGK3t" target="_blank" rel="noopener">Get the guide &rarr;</a></div>
+      <div class="guide"><h3>Got Employer-Sponsored Life Insurance?</h3><a href="https://api.leadconnectorhq.com/widget/form/6HGWcRjoJcfS6QFxr84Z" target="_blank" rel="noopener">Get the guide &rarr;</a></div>
+      <div class="guide"><h3>Strategies to Help Make Your Portfolio Tax Efficient</h3><a href="https://api.leadconnectorhq.com/widget/form/5ralIt95hytWNIkuJrr6" target="_blank" rel="noopener">Get the guide &rarr;</a></div>
+    </div>
+  </div>
+</section>
+<section class="edu-sec" style="background:#fafbfc;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <span class="eyebrow">Business Planning</span>
+    <h2>For owners thinking about growth, succession, and the exit.</h2>
+    <div class="guide-grid">
+      <div class="guide"><h3>Shield Your Success: Critical Tax Strategies for Business Owners Before 2026</h3><a href="https://api.leadconnectorhq.com/widget/form/qGosbQXZkxL0xnbRLZCR" target="_blank" rel="noopener">Get the guide &rarr;</a></div>
+      <div class="guide"><h3>A Business Plan Can Be Your Guide to Growth</h3><a href="https://api.leadconnectorhq.com/widget/form/NDvhZ3so3BhunB9La3im" target="_blank" rel="noopener">Get the guide &rarr;</a></div>
+      <div class="guide"><h3>Retirement Plans for Small Businesses</h3><a href="https://api.leadconnectorhq.com/widget/form/4aJ1NIJFx6B6nVK7EBPd" target="_blank" rel="noopener">Get the guide &rarr;</a></div>
+      <div class="guide"><h3>Tax Planning for Income</h3><a href="https://api.leadconnectorhq.com/widget/form/i1KjGw7zWl7ZWvvrcLHk" target="_blank" rel="noopener">Get the guide &rarr;</a></div>
+      <div class="guide"><h3>How To Exit Your Business &amp; Enter Retirement</h3><a href="https://api.leadconnectorhq.com/widget/form/LEL2Jkcl7b6VfdXKiyfu" target="_blank" rel="noopener">Get the guide &rarr;</a></div>
+      <div class="guide"><h3>Business Owner Guides (complete set)</h3><a href="https://api.leadconnectorhq.com/widget/form/ghDch8TA24AGyiAOrt8p" target="_blank" rel="noopener">Get the guide &rarr;</a></div>
+    </div>
+  </div>
+</section>
+<section class="edu-sec">
+  <div class="wrap">
+    <span class="eyebrow">Retirement</span>
+    <h2>Income, Social Security, healthcare, and the years after work.</h2>
+    <div class="guide-grid">
+      <div class="guide"><h3>19 Sources of Retirement Income</h3><a href="https://api.leadconnectorhq.com/widget/form/Xa29Z40CqkWci0ARWXac" target="_blank" rel="noopener">Get the guide &rarr;</a></div>
+      <div class="guide"><h3>The Social Security Guide: Optimizing Your Social Security in Today&rsquo;s World</h3><a href="https://api.leadconnectorhq.com/widget/form/ID1xyv3Yg1VYXKZCTycX" target="_blank" rel="noopener">Get the guide &rarr;</a></div>
+      <div class="guide"><h3>Long Term Care Planning</h3><a href="https://api.leadconnectorhq.com/widget/form/Bix7AhmBzsYCgHr0ez5K" target="_blank" rel="noopener">Get the guide &rarr;</a></div>
+      <div class="guide"><h3>10 Common Social Security Mistakes to Avoid</h3><a href="https://api.leadconnectorhq.com/widget/form/hilon87BbRC4JsPPw5aP" target="_blank" rel="noopener">Get the guide &rarr;</a></div>
+      <div class="guide"><h3>Retirement Readiness Roadmap</h3><a href="https://api.leadconnectorhq.com/widget/form/98ZVsg54ZkvPIbBpZxXS" target="_blank" rel="noopener">Get the guide &rarr;</a></div>
+      <div class="guide"><h3>Roth Opportunities After the One Big Beautiful Bill Act</h3><a href="https://api.leadconnectorhq.com/widget/form/YguW6VwsO3nnUWTGMWlJ" target="_blank" rel="noopener">Get the guide &rarr;</a></div>
+    </div>
+  </div>
+</section>
+<section class="edu-sec" style="background:#fafbfc;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <span class="eyebrow">Annuities</span>
+    <h2>How guaranteed income fits into a retirement plan.</h2>
+    <div class="guide-grid">
+      <div class="guide"><h3>Financial Basics: Annuities 101</h3><a href="https://api.leadconnectorhq.com/widget/form/pzKyPLB498a3UIweu0DI" target="_blank" rel="noopener">Get the guide &rarr;</a></div>
+      <div class="guide"><h3>4 Ways Annuities Help You Get More Out of Your Retirement</h3><a href="https://api.leadconnectorhq.com/widget/form/yZcSeLpbLUAeTnP2a6uy" target="_blank" rel="noopener">Get the guide &rarr;</a></div>
+    </div>
+  </div>
+</section>
+<section class="edu-sec">
+  <div class="wrap">
+    <span class="eyebrow">Financial Planning</span>
+    <h2>Family, protection, and the decisions in between.</h2>
+    <div class="guide-grid">
+      <div class="guide"><h3>This Could Be the Last Sandwich Generation</h3><a href="https://api.leadconnectorhq.com/widget/form/BL7WM4TzNYwaDY8XkDuQ" target="_blank" rel="noopener">Get the guide &rarr;</a></div>
+      <div class="guide"><h3>How You Can Protect Yourself from Identity Theft Online</h3><a href="https://api.leadconnectorhq.com/widget/form/EbG3SU8ssXk7ryuG51QD" target="_blank" rel="noopener">Get the guide &rarr;</a></div>
+      <div class="guide"><h3>Market Volatility</h3><a href="https://api.leadconnectorhq.com/widget/form/uJKSmoM0LQSpuI0KW0SF" target="_blank" rel="noopener">Get the guide &rarr;</a></div>
+      <div class="guide"><h3>Estate Preparation Is An Act Of Love</h3><a href="https://api.leadconnectorhq.com/widget/form/IXJ2t4MtNKuXcvEDKs2V" target="_blank" rel="noopener">Get the guide &rarr;</a></div>
+      <div class="guide"><h3>Saving for Child Education</h3><a href="https://api.leadconnectorhq.com/widget/form/5ralIt95hytWNIkuJrr6" target="_blank" rel="noopener">Get the guide &rarr;</a></div>
+    </div>
+  </div>
+</section>
+<section class="edu-sec">
+  <div class="wrap">
+    <span class="eyebrow">Our Books</span>
+    <h2><em>It&rsquo;s Your Wealth &mdash; Keep It</em> by John L. Smallwood, CFP&reg;</h2>
+    <p style="max-width:62ch;color:#45474d">The definitive guide to protecting and growing what you&rsquo;ve earned. Read the first chapter free, or get the full book.</p>
+    <div class="hero-cta" style="margin-top:22px">
+      <a class="btn" href="https://api.leadconnectorhq.com/widget/form/yKpbLuLdt9RZgaeDrcJa" target="_blank" rel="noopener">Download a free chapter &rarr;</a>
+      <a class="link-secondary" href="https://www.amazon.com/Its-Your-Wealth-Keep-Definitive-Protecting/dp/1642250988" target="_blank" rel="noopener">Buy on Amazon</a>
+    </div>
+  </div>
+</section>
+<section class="final">
+  <div class="wrap">
+    <span class="eyebrow">One step</span>
+    <h2>Prefer to talk it through?</h2>
+    <p>Sit down with an advisor for a no-cost, no-obligation Wealth Curve Conversation.</p>
+    <div class="hero-cta">
+      <a class="btn" href="/schedule">Schedule a Wealth Curve Conversation &rarr;</a>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <img src="https://smallwoodassociates.com/wp-content/uploads/2025/01/Smallwood_White_Horizontal-1200x335-1-1024x286.png" alt="Smallwood Wealth Management">
+    <div class="foot-top">
+      <div>
+        <h4>Smallwood Wealth Management</h4>
+        <a href="https://www.google.com/maps/place/199+Broad+St,+Red+Bank,+NJ+07701">199 Broad St, Red Bank, NJ 07701</a>
+        <a href="tel:732-542-1565">Phone: (732) 542-1565</a>
+        <a href="tel:800-797-1000">Toll Free: (800) 797-1000</a>
+        <a href="mailto:clientservices@smallwoodwealth.com">clientservices@smallwoodwealth.com</a>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="/#curve">The Wealth Curve</a>
+        <a href="/our-process">Our Process</a>
+        <a href="/our-team">Our Team</a>
+        <a href="/events">Events</a>
+        <a href="/education">Education</a>
+      </div>
+      <div>
+        <h4>Get Started</h4>
+        <a href="/scorecard">Take the Scorecard</a>
+        <a href="/schedule">Schedule a Conversation</a>
+        <a href="/client-portal">Client Portal</a>
+        <a href="/contact">Contact Us</a>
+      </div>
+    </div>
+    <div class="disc">
+      <p>This communication is strictly intended for individuals residing in the states of AZ, CA, CT, DC, DE, FL, GA, IL, LA, MA, MD, ME, NC, NH, NJ, NM, NY, OH, PA, RI, SC, TN, TX, UT, VA. No offers may be made or accepted from any resident outside these states due to various regulations and registration requirements regarding investment products and services. Investments are not FDIC- or NCUA-insured, are not guaranteed by a bank/financial institution, and are subject to risks, including possible loss of the principal invested. The information provided on this website is not intended as tax or legal advice. Please consult legal or tax professionals for specific information regarding your individual situation. Hyperlinks on this site point to websites not affiliated with Regal Investment Advisors or Smallwood Wealth Investment Management, LLC. These links are provided as a convenience only. Regal Investment Advisors and Smallwood Wealth Investment Management, LLC disclaim any responsibility for the accuracy of the information on those other websites.</p>
+      <p>Investment Advisory Services provided by Smallwood Wealth Investment Management, LLC, an SEC registered investment advisor. Headquartered at 199 Broad Street, Red Bank, NJ 07701-2056. Securities offered through Regulus Financial Group, LLC, Member FINRA/SIPC, Headquartered at 2687 44th St. SE, Kentwood, MI 49512. Regulus Financial Group, LLC and Smallwood Wealth Investment Management, LLC are not affiliated companies. Registration with the SEC does not imply any level of skill or training.</p>
+      <p>NOT FDIC INSURED. NOT BANK GUARANTEED. MAY LOSE VALUE, INCLUDING LOSS OF PRINCIPAL. NOT INSURED BY ANY STATE OR FEDERAL AGENCY.</p>
+      <p><a href="https://smallwoodassociates.com/privacy-policy/">Privacy Policy</a> &nbsp;|&nbsp; <a href="https://smallwoodassociates.com/terms-of-use/">Terms of Use</a> &nbsp;|&nbsp; <a href="https://smallwoodassociates.com/wp-content/uploads/2025/04/SWIM-4-09-2025-Form-CRS.pdf">Form CRS</a> &nbsp;|&nbsp; <a href="https://regal-regulus.com/disclosures">Regulus Disclosures</a></p>
+    </div>
+  </div>
+</footer>
+<!-- Google Tag Manager (same container as the live site; loads site tags incl. chat if configured there) -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PH7597RV');</script>
+<!-- End Google Tag Manager -->
+<!-- Pure Chat: paste the account snippet from the live site's Pure Chat dashboard below.
+     The widget is domain-bound, so it activates once this site is served on smallwoodassociates.com.
+     Standard form: -->
+<script type="text/javascript">window.purechatApi={l:[],t:[],on:function(){this.l.push(arguments)}};(function(){var done=false;var script=document.createElement('script');script.async=true;script.type='text/javascript';script.src='https://app.purechat.com/VisitorWidget/WidgetScript';document.getElementsByTagName('HEAD').item(0).appendChild(script);script.onreadystatechange=script.onload=function(e){if(!done&&(!this.readyState||this.readyState=='loaded'||this.readyState=='complete')){var w=new PCWidget({c:'PURECHAT_WIDGET_ID',f:true});done=true;}};})();</script>
+<script>
+(function(){document.querySelectorAll('[data-sw-dd]').forEach(function(dd){var b=dd.querySelector('.sw-dd__btn');function set(o){dd.classList.toggle('is-open',o);b.setAttribute('aria-expanded',o)}
+b.addEventListener('click',function(e){e.stopPropagation();set(!dd.classList.contains('is-open'))});
+dd.addEventListener('keydown',function(e){if(e.key==='Escape'){set(false);b.focus()}});
+document.addEventListener('click',function(e){if(!dd.contains(e.target))set(false)});
+dd.addEventListener('focusout',function(e){if(!dd.contains(e.relatedTarget))set(false)});});})();
+</script>
+</body>
+</html>
