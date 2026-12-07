@@ -380,10 +380,6 @@
 <!-- Google Tag Manager (same container as the live site; loads site tags incl. chat if configured there) -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PH7597RV');</script>
 <!-- End Google Tag Manager -->
-<!-- Pure Chat: paste the account snippet from the live site's Pure Chat dashboard below.
-     The widget is domain-bound, so it activates once this site is served on smallwoodassociates.com.
-     Standard form: -->
-<script type="text/javascript">window.purechatApi={l:[],t:[],on:function(){this.l.push(arguments)}};(function(){var done=false;var script=document.createElement('script');script.async=true;script.type='text/javascript';script.src='https://app.purechat.com/VisitorWidget/WidgetScript';document.getElementsByTagName('HEAD').item(0).appendChild(script);script.onreadystatechange=script.onload=function(e){if(!done&&(!this.readyState||this.readyState=='loaded'||this.readyState=='complete')){var w=new PCWidget({c:'PURECHAT_WIDGET_ID',f:true});done=true;}};})();</script>
 <script>
 (function(){document.querySelectorAll('[data-sw-dd]').forEach(function(dd){var b=dd.querySelector('.sw-dd__btn');function set(o){dd.classList.toggle('is-open',o);b.setAttribute('aria-expanded',o)}
 b.addEventListener('click',function(e){e.stopPropagation();set(!dd.classList.contains('is-open'))});
@@ -391,5 +387,8 @@ dd.addEventListener('keydown',function(e){if(e.key==='Escape'){set(false);b.focu
 document.addEventListener('click',function(e){if(!dd.contains(e.target))set(false)});
 dd.addEventListener('focusout',function(e){if(!dd.contains(e.relatedTarget))set(false)});});})();
 </script>
+<!-- HighLevel chat widget (same widget the previous site loaded through Tag Manager) -->
+<div data-chat-widget data-widget-id="67573d097dc8772696b6a796" data-location-id="6ldm4RnhhJSFnRqcvcK0"></div>
+<script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="67573d097dc8772696b6a796" defer></script>
 </body>
 </html>
