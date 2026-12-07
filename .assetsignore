@@ -1,0 +1,13 @@
+.git
+.github
+.gitattributes
+.DS_Store
+.assetsignore
+wrangler.jsonc
+README.md
+node_modules
+.wrangler
+# internal working documents, not for the public site
+docx-extract.txt
+uploads/*.docx
+tools

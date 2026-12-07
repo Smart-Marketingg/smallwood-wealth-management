@@ -1,0 +1,22 @@
+# Working files and print pieces: reachable by direct link, kept out of search.
+/*.dc
+  X-Robots-Tag: noindex
+/smallwood-retiree-cards
+  X-Robots-Tag: noindex
+/uploads/199-broad
+  X-Robots-Tag: noindex
+/uploads/our-team
+  X-Robots-Tag: noindex
+/uploads/insights-nav-dropdown
+  X-Robots-Tag: noindex
+/uploads/smallwood-homepage-redesign
+  X-Robots-Tag: noindex
+/uploads/smallwood-retiree-cards
+  X-Robots-Tag: noindex
+/uploads/wealth-curve-quiz
+  X-Robots-Tag: noindex
+/uploads/refwsmallwoodwebsiterefreshetc/*
+  X-Robots-Tag: noindex
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
