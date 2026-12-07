@@ -37,9 +37,8 @@ a{color:#1b164e;text-decoration:none} a:hover{color:#2c2570}
   <sc-for list="{{ folds }}" as="fold" hint-placeholder-count="3">
     <section style="padding:72px 28px;border-bottom:1px solid #e4e8ee">
       <div style="max-width:1000px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center">
-        <div style="aspect-ratio:16/9;background:#eef5fd;border:1px solid #e4e8ee;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;order:{{ fold.mediaOrder }}">
-          <div style="width:64px;height:64px;border-radius:50%;background:#1b164e;display:flex;align-items:center;justify-content:center"><div style="width:0;height:0;border-top:12px solid transparent;border-bottom:12px solid transparent;border-left:20px solid #a3cef2;margin-left:5px"></div></div>
-          <div style="font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#6f7178;font-weight:600;text-align:center;padding:0 20px">{{ fold.videoLabel }}</div>
+        <div style="display:flex;justify-content:center;order:{{ fold.mediaOrder }}">
+          <video controls playsinline preload="metadata" poster="{{ fold.poster }}" src="{{ fold.video }}" title="{{ fold.videoLabel }}" style="width:100%;max-width:340px;aspect-ratio:9/16;background:#1b164e;border:1px solid #e4e8ee;border-radius:4px;display:block;object-fit:cover"></video>
         </div>
         <div style="display:flex;flex-direction:column;align-items:flex-start;gap:16px">
           <span style="font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:#7bb0e6;font-weight:600">{{ fold.eyebrow }}</span>
@@ -62,7 +61,7 @@ a{color:#1b164e;text-decoration:none} a:hover{color:#2c2570}
   <footer style="background:#151140;color:#8f92a8;padding:36px 28px">
     <div style="max-width:1000px;margin:0 auto;font-size:11px;line-height:1.7">
       <p style="margin:0 0 8px">The Wealth Curve Conversation is an introductory, educational meeting. It is not investment, tax, or legal advice, and no advisory relationship is formed by scheduling or attending. Investment advisory services offered through Smallwood Wealth Investment Management, LLC, an SEC-registered investment adviser; securities offered through Regulus Financial Group, LLC, Member FINRA/SIPC. 199 Broad Street, Red Bank, NJ 07701.</p>
-      <p style="margin:0;color:#a3cef2;font-style:italic">Draft &mdash; videos pending; copy pending Regulus compliance review before launch.</p>
+      <p style="margin:0;color:#a3cef2;font-style:italic">Draft &mdash; copy and videos pending Regulus compliance review before launch.</p>
     </div>
   </footer>
 
@@ -79,9 +78,10 @@ class Component extends DCLogic {
     return {
       stickyCta: this.props.stickyCta ?? false,
       folds: [
-        { eyebrow: "What it is", title: "A look at your whole picture — not a pitch.", body: "John walks through what the Wealth Curve measures: lifetime taxes, income order, protection, and legacy. You'll see how your Scorecard answers map to the levers that matter.", cta: "Schedule the conversation", videoLabel: "[Video 1 — John: what the conversation is]", mediaOrder: 0 },
-        { eyebrow: "What you leave with", title: "Your gaps, named and prioritized.", body: "You leave knowing your three biggest opportunity areas and what a full Wealth Curve Blueprint would measure against your real numbers. Whether you go further is entirely up to you.", cta: "See my gaps in plain terms", videoLabel: "[Video 2 — John: what you leave with]", mediaOrder: 2 },
-        { eyebrow: "What it isn't", title: "Nothing sold. Nothing signed.", body: "It's an educational conversation. No products, no paperwork, no follow-up pressure. If it's not a fit, you'll still leave with a clearer read on your plan than you walked in with.", cta: "Pick a time", videoLabel: "[Video 3 — John: what it isn't]", mediaOrder: 0 }
+        // VIDEOS: self-hosted for now (uploads/video/). When the YouTube uploads are ready, swap each <video> for a youtube-nocookie iframe.
+        { eyebrow: "What it is", title: "A look at your whole picture — not a pitch.", body: "John walks through what the Wealth Curve measures: lifetime taxes, income order, protection, and legacy. You'll see how your Scorecard answers map to the levers that matter.", cta: "Schedule the conversation", videoLabel: "John: what the Wealth Curve Conversation is", video: "./uploads/video/wealth-curve-conversation.mp4", poster: "./uploads/video/wealth-curve-conversation-poster.jpg", mediaOrder: 0 },
+        { eyebrow: "What you leave with", title: "Your gaps, named and prioritized.", body: "You leave knowing your three biggest opportunity areas and what a full Wealth Curve Blueprint would measure against your real numbers. Whether you go further is entirely up to you.", cta: "See my gaps in plain terms", videoLabel: "John: how the Wealth Curve journey works", video: "./uploads/video/wealth-curve-journey.mp4", poster: "./uploads/video/wealth-curve-journey-poster.jpg", mediaOrder: 2 },
+        { eyebrow: "What it isn't", title: "Nothing sold. Nothing signed.", body: "It's an educational conversation. No products, no paperwork, no follow-up pressure. If it's not a fit, you'll still leave with a clearer read on your plan than you walked in with.", cta: "Pick a time", videoLabel: "John: who we are and how we work", video: "./uploads/video/johns-standing.mp4", poster: "./uploads/video/johns-standing-poster.jpg", mediaOrder: 0 }
       ]
     };
   }
