@@ -372,42 +372,15 @@
       <p>In-person sessions at our Red Bank office on retirement income, taxes, protection, and legacy. Dates aren&rsquo;t set yet &mdash; leave your details and we&rsquo;ll contact you as soon as the schedule is out.</p>
     </div>
     <div id="event-updates" class="wrap" style="max-width:760px;padding:0">
-      <form id="interest" class="cform">
+      <div class="cform-embed" style="min-height:470px">
         <h3 style="font-size:19px;margin-bottom:18px">Keep me posted on 2027 events</h3>
-        <div class="g2">
-          <div class="f"><label for="i_first">First name</label><input id="i_first" required placeholder="First name"></div>
-          <div class="f"><label for="i_last">Last name</label><input id="i_last" placeholder="Last name"></div>
-          <div class="f"><label for="i_email">Email</label><input id="i_email" type="email" required placeholder="you@email.com"></div>
-          <div class="f"><label for="i_phone">Phone</label><input id="i_phone" type="tel" placeholder="Phone"></div>
-        </div>
-        <div class="f" style="margin-top:14px"><label for="i_format">I&rsquo;m most interested in</label><select id="i_format"><option>Live seminars in Red Bank</option><option>Online webinars</option><option>Both</option></select></div>
-        <div class="f" style="margin-top:14px"><label for="i_topics">Topics you&rsquo;d like us to cover <span style="font-weight:400;color:var(--gray)">(optional)</span></label><textarea id="i_topics" rows="3" placeholder="e.g., Social Security timing, Roth conversions, selling a business"></textarea></div>
-        <div style="display:flex;align-items:center;gap:18px;margin-top:20px;flex-wrap:wrap">
-          <button class="btn" type="submit">Keep me posted &rarr;</button>
-          <span style="font-size:12.5px;color:var(--gray)">No cost &middot; Educational only</span>
-        </div>
-        <p style="margin-top:14px;font-size:11.5px;color:var(--gray)">Your information is private and never shared.</p>
-      </form>
-      <div id="interest-done" style="display:none;background:var(--sky-tint);border:1px solid var(--line);border-radius:4px;padding:36px 30px;text-align:center">
-        <h3 style="font-size:24px;margin-bottom:10px">Thanks &mdash; you&rsquo;re on the list.</h3>
-        <p style="font-size:15px;color:#45474d;max-width:44ch;margin:0 auto">We&rsquo;ll be in touch as soon as the 2027 schedule is set.</p>
+        <iframe src="https://api.leadconnectorhq.com/widget/form/XHA7zkFxRkhH4XtvG8x6" id="inline-XHA7zkFxRkhH4XtvG8x6" title="Events 2027 interest list" style="width:100%;height:470px;border:none;border-radius:4px" data-layout="{'id':'INLINE'}" data-trigger-type="alwaysShow" data-activation-type="alwaysActivated" data-deactivation-type="neverDeactivate" data-form-id="XHA7zkFxRkhH4XtvG8x6" data-height="470" data-layout-iframe-id="inline-XHA7zkFxRkhH4XtvG8x6"></iframe>
+        <p style="margin-top:10px;font-size:11.5px;color:var(--gray)">No cost &middot; Educational only. Your information is private and never shared.</p>
       </div>
+      <script src="https://link.msgsndr.com/js/form_embed.js"></script>
     </div>
   </div>
 </section>
-<script>
-document.getElementById('interest').addEventListener('submit',function(e){
-  e.preventDefault();
-  var v=function(id){var el=document.getElementById(id);return el?el.value.trim():''};
-  var payload={source:'Events page - 2027 interest list',submittedAt:new Date().toISOString(),
-    contact:{firstName:v('i_first'),lastName:v('i_last'),email:v('i_email'),phone:v('i_phone')},format:v('i_format'),topics:v('i_topics')};
-  var WEBHOOK_URL='';
-  if(WEBHOOK_URL){fetch(WEBHOOK_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)}).catch(function(){});}
-  else{console.log('PREVIEW MODE - interest payload:',payload);}
-  document.getElementById('interest').style.display='none';
-  document.getElementById('interest-done').style.display='block';
-});
-</script>
 <section style="background:#fafbfc;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
   <div class="wrap">
     <div class="sec-head">
