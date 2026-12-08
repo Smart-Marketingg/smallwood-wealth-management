@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+User-agent: SmarshBot/1.0
+Allow: /
+
+Sitemap: https://smallwoodassociates.com/sitemap.xml
