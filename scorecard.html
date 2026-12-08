@@ -62,6 +62,9 @@
   body{font-family:var(--body);color:var(--near-black);background:var(--white);line-height:1.55;-webkit-font-smoothing:antialiased}
   .stage{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:40px 20px}
   .card{width:100%;max-width:760px;background:var(--white)}
+  .brandbar{background:var(--navy);height:64px;display:flex;align-items:center;justify-content:center;padding:0 20px}
+  .brandbar img{height:32px;width:auto;display:block}
+  .stage{min-height:calc(100vh - 64px)}
   .progress-wrap{position:fixed;top:0;left:0;right:0;height:4px;background:var(--cool-gray);z-index:50}
   .progress-bar{height:100%;width:0;background:var(--copper);transition:width .4s ease}
 
@@ -158,6 +161,7 @@
 <body>
 
 <div class="progress-wrap"><div class="progress-bar" id="progress"></div></div>
+<a class="brandbar" href="/" aria-label="Smallwood Wealth Management home"><img src="https://smallwoodassociates.com/wp-content/uploads/2025/01/Smallwood_White_Horizontal-1200x335-1-1024x286.png" alt="Smallwood Wealth Management"></a>
 <div class="stage"><div class="card" id="app"></div></div>
 
 <script>
@@ -291,7 +295,6 @@ function render(){
 function renderIntro(){
   setProgress(0);
   app.innerHTML = `
-    <div class="wordmark">Smallwood<small>Wealth Management</small></div>
     <div class="kicker">The Wealth Curve Assessment</div>
     <h1>Most people aren't as prepared as they think.</h1>
     <p class="lede">In about two minutes, see where you stand across the levers that decide how much you keep in tax, how well you're protected, and how much reaches the people you love.</p>

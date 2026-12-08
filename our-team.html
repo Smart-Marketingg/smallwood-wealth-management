@@ -98,7 +98,8 @@
   .nav ul{display:flex;gap:16px;list-style:none;align-items:center}
   .nav ul a{font-size:13px;font-weight:500;color:#dfe2ee;letter-spacing:.01em;white-space:nowrap}
   .nav ul a:hover{color:#fff}
-  .nav-right{display:flex;align-items:center;gap:16px}
+  .nav-right{display:flex;align-items:center;gap:16px;margin-left:28px;padding-left:24px;border-left:1px solid rgba(255,255,255,.18)}
+  @media(max-width:1150px){.nav-right{margin-left:0;padding-left:0;border-left:0}}
   .portal{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--sky);font-weight:600}
   .nav .btn{white-space:nowrap;padding:10px 20px;font-size:13.5px;background:#fff;color:var(--navy);border-color:#fff}
   .nav .btn:hover{background:var(--sky);border-color:var(--sky);color:var(--navy);box-shadow:none}
@@ -269,6 +270,7 @@
 .tm .tm-svcgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#d9dde2;border:1px solid #d9dde2;margin-top:40px}
 .tm .tm-svc{background:#fff;padding:26px 24px;display:grid;grid-template-columns:64px 1fr;gap:16px;align-items:start}
 .tm .tm-svc img{width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:top;background:var(--tm-band)}
+.tm .tm-ini{width:64px;height:64px;border-radius:50%;background:var(--navy);color:var(--sky);display:flex;align-items:center;justify-content:center;font-family:'Nunito',sans-serif;font-size:20px;font-weight:600}
 .tm .tm-svc .area{font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--tm-warm)}
 .tm .tm-svc h3{font-size:16px;margin:4px 0 6px}
 .tm .tm-svc p{font-size:13px;color:var(--tm-mute);line-height:1.55}
@@ -498,19 +500,27 @@
     <div class="tm-svcgrid">
       <div class="tm-svc">
         <img loading="lazy" src="https://smallwoodassociates.com/wp-content/uploads/elementor/thumbs/Christine-Flynn-Headshot-scaled-rlbop4spb3di7s4zn7c6p8u2zxe5swvbfkiu2thnyg.jpg" alt="Christine Flynn">
-        <div><div class="area">Investments</div><h3>Christine Flynn</h3><p>Account paperwork, transfers, distributions, and statements.</p><a href="mailto:cflynn@smallwoodwealth.com">cflynn@smallwoodwealth.com</a></div>
+        <div><div class="area">Client Relations Coordinator &middot; Investments</div><h3>Christine Flynn</h3><p>Account paperwork, transfers, distributions, and statements.</p><a href="mailto:cflynn@smallwoodwealth.com">cflynn@smallwoodwealth.com</a></div>
       </div>
       <div class="tm-svc">
         <img loading="lazy" src="https://smallwoodassociates.com/wp-content/uploads/elementor/thumbs/Ariana-Lunderman-bio-2023-qjpq9ra0j73cwfe8nq8qai9s692cqblvln2vr6s6u8.png" alt="Ariana Lunderman">
-        <div><div class="area">Insurance</div><h3>Ariana Lunderman</h3><p>Policy service, beneficiary changes, and coverage questions.</p><a href="mailto:alunderman@smallwoodwealth.com">alunderman@smallwoodwealth.com</a></div>
+        <div><div class="area">Client Service Representative &middot; Insurance</div><h3>Ariana Lunderman</h3><p>Policy service, beneficiary changes, and coverage questions.</p><a href="mailto:alunderman@smallwoodwealth.com">alunderman@smallwoodwealth.com</a></div>
       </div>
       <div class="tm-svc">
         <img loading="lazy" src="https://smallwoodassociates.com/wp-content/uploads/elementor/thumbs/image004-1-rlboh71qdlpwkbibkuyfj63ldgay56574hm21as4gw.jpg" alt="Christina Nieves">
-        <div><div class="area">Annuities</div><h3>Christina Nieves</h3><p>Annuity service, income elections, and contract questions.</p><a href="mailto:cnieves@smallwoodwealth.com">cnieves@smallwoodwealth.com</a></div>
+        <div><div class="area">Client Service Representative &middot; Annuities</div><h3>Christina Nieves</h3><p>Annuity service, income elections, and contract questions.</p><a href="mailto:cnieves@smallwoodwealth.com">cnieves@smallwoodwealth.com</a></div>
+      </div>
+      <div class="tm-svc">
+        <!-- PHOTO PENDING: replace with <img loading="lazy" src="..." alt="James Tovey"> --><div class="tm-ini" aria-hidden="true">JT</div>
+        <div><div class="area">Client Service Representative</div><h3>James Tovey</h3><p>General client requests and scheduling.</p><a href="mailto:jtovey@smallwoodwealth.com">jtovey@smallwoodwealth.com</a></div>
       </div>
       <div class="tm-svc">
         <img loading="lazy" src="https://smallwoodassociates.com/wp-content/uploads/elementor/thumbs/Jack-Smallwood-bio-2023-qjpq5f8t0p5rd5ovyusnsln9kaff8kefo6sa397jj4.png" alt="John L. 'Jack' Smallwood, Jr.">
-        <div><div class="area">Operations &amp; Strategy</div><h3>John L. “Jack” Smallwood, Jr.</h3><p>Business operations and firm strategy.</p><a href="mailto:jack@smallwoodwealth.com">jack@smallwoodwealth.com</a></div>
+        <div><div class="area">Business Operations &amp; Strategy</div><h3>John L. “Jack” Smallwood, Jr.</h3><p>Business operations and firm strategy.</p><a href="mailto:jack@smallwoodwealth.com">jack@smallwoodwealth.com</a></div>
+      </div>
+      <div class="tm-svc">
+        <!-- PHOTO PENDING: replace with <img loading="lazy" src="..." alt="Jen Moloney"> --><div class="tm-ini" aria-hidden="true">JM</div>
+        <div><div class="area">Director of Marketing</div><h3>Jen Moloney</h3><p>Marketing, events, and communications.</p><a href="mailto:jmoloney@smallwoodwealth.com">jmoloney@smallwoodwealth.com</a></div>
       </div>
       <div class="tm-svc">
         <img loading="lazy" src="https://smallwoodassociates.com/wp-content/uploads/elementor/thumbs/Marissa_Professional-Imagev1-rn0ou0bskwypkvn98sf5cfh1d06r13uoqs2csynvz4.jpg" alt="Marissa Rudolph">
@@ -530,7 +540,7 @@
     <div class="v-links">
       <a href="https://brokercheck.finra.org/"><strong>FINRA BrokerCheck →</strong><span>Registered representative records</span></a>
       <a href="https://adviserinfo.sec.gov/"><strong>SEC Adviser Search →</strong><span>Smallwood Wealth Investment Management, LLC</span></a>
-      <a href="https://smallwoodassociates.com/wp-content/uploads/2025/04/SWIM-4-09-2025-Form-CRS.pdf"><strong>Form CRS →</strong><span>Our client relationship summary</span></a>
+      <a href="https://smallwoodwealth.app.box.com/v/smallwoodwealth-disclosure-hub/file/1806903855742" target="_blank" rel="noopener"><strong>Form CRS →</strong><span>Our client relationship summary</span></a>
     </div>
   </div>
 </section>
@@ -580,7 +590,7 @@
       <p>This communication is strictly intended for individuals residing in the states of AZ, CA, CT, DC, DE, FL, GA, IL, LA, MA, MD, ME, NC, NH, NJ, NM, NY, OH, PA, RI, SC, TN, TX, UT, VA. No offers may be made or accepted from any resident outside these states due to various regulations and registration requirements regarding investment products and services. Investments are not FDIC- or NCUA-insured, are not guaranteed by a bank/financial institution, and are subject to risks, including possible loss of the principal invested. The information provided on this website is not intended as tax or legal advice. Please consult legal or tax professionals for specific information regarding your individual situation. Hyperlinks on this site point to websites not affiliated with Regal Investment Advisors or Smallwood Wealth Investment Management, LLC. These links are provided as a convenience only. Regal Investment Advisors and Smallwood Wealth Investment Management, LLC disclaim any responsibility for the accuracy of the information on those other websites.</p>
       <p>Investment Advisory Services provided by Smallwood Wealth Investment Management, LLC, an SEC registered investment advisor. Headquartered at 199 Broad Street, Red Bank, NJ 07701-2056. Securities offered through Regulus Financial Group, LLC, Member FINRA/SIPC, Headquartered at 2687 44th St. SE, Kentwood, MI 49512. Regulus Financial Group, LLC and Smallwood Wealth Investment Management, LLC are not affiliated companies. Registration with the SEC does not imply any level of skill or training.</p>
       <p>NOT FDIC INSURED. NOT BANK GUARANTEED. MAY LOSE VALUE, INCLUDING LOSS OF PRINCIPAL. NOT INSURED BY ANY STATE OR FEDERAL AGENCY.</p>
-      <p><a href="https://smallwoodassociates.com/privacy-policy/">Privacy Policy</a> &nbsp;|&nbsp; <a href="https://smallwoodassociates.com/terms-of-use/">Terms of Use</a> &nbsp;|&nbsp; <a href="https://smallwoodassociates.com/wp-content/uploads/2025/04/SWIM-4-09-2025-Form-CRS.pdf">Form CRS</a> &nbsp;|&nbsp; <a href="https://regal-regulus.com/disclosures">Regulus Disclosures</a></p>
+      <p><a href="https://smallwoodassociates.com/privacy-policy/">Privacy Policy</a> &nbsp;|&nbsp; <a href="https://smallwoodassociates.com/terms-of-use/">Terms of Use</a> &nbsp;|&nbsp; <a href="https://smallwoodwealth.app.box.com/v/smallwoodwealth-disclosure-hub/file/1806903855742" target="_blank" rel="noopener">Form CRS</a> &nbsp;|&nbsp; <a href="https://regal-regulus.com/disclosures">Regulus Disclosures</a></p>
     </div>
   </div>
 </footer>
